@@ -1,27 +1,30 @@
-### Hello, my name is Victor Hugo Camerro!!!
-I'm a FullStack Developer!
-</br>
+# Victor Hugo Camerro
+
+**Full-Stack Software Engineer** — Go · TypeScript · React · Node.js · Docker & Kubernetes
+
+I build distributed systems and production software. Currently the creator of **[NullPeer](https://nullpeer.com)** — an open-source, end-to-end encrypted P2P messenger (Flutter + Go/WebRTC) with messages, calls, groups and communities.
+
+---
+
+## Featured Project
+
+### [NullPeer](https://nullpeer.com) — P2P E2EE Messenger
+A cross-platform messenger (Android, iOS, Web, Desktop) where the server is only a matchmaker: messages and calls travel peer-to-peer with **Argon2id / Ed25519 / X25519 / AES-256-GCM** encryption.
+
+- **Stack:** Flutter, Go, WebRTC, Docker
+- **Highlights:** E2EE architecture, P2P signaling, multi-platform client
+
+---
+
 <div>
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Llocus&show_icons=true&theme=radical"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Llocus&layout=compact&langs_count=7&theme=radical"/> 
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Llocus&show_icons=true&theme=radical&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Llocus&layout=compact&langs_count=7&theme=radical&hide_border=true"/>
 </div>
 
 ##
-![Visitors Counter](https://komarev.com/ghpvc/?username=Llocus)
-<div>
-<h2><p>Contact Info:</p>
-<a href="https://www.linkedin.com/in/victor-hugo-camerro-00b488181" target="blank"><img align="left" src="icons/linkedin.svg" alt="Llocus" width="22px" /></a>
-<a href="https://fb.com/victor.hugocamerro.39" target="blank"><img align="left" src="icons/facebook.svg" alt="Llocus" width="22px" /></a>
-<a href="https://api.whatsapp.com/send/?phone=%2B5517996501023" target="blank"><img align="left" src="icons/whatsapp.svg" alt="Llocus" width="22px" /></a>
-    </br>
-</div>
-</h2>
 
+## Contact
 
-
-
-
-![Snake Animation](https://github.com/Llocus/Llocus/blob/output/github-contribution-grid-snake.svg)
-
-
-
+- **Portfolio:** [victorcamerro.netlify.app](https://victorcamerro.netlify.app)
+- **LinkedIn:** [victor-hugo-camerro](https://www.linkedin.com/in/victor-hugo-camerro-00b488181)
+- **Email:** vh.camerro@gmail.com
